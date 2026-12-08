@@ -1,4 +1,4 @@
-# MetabolicTrack Lab PM — Scheduled Jobs
+# PILOT — Scheduled Jobs
 # Each entry sources /app/cron_env.sh first — cron does not otherwise see the
 # container's DATABASE_URL / SECRET_KEY / FERNET_KEY env vars (see entrypoint.sh).
 0 10 * * 1-5 . /app/cron_env.sh && cd /app && python -m jobs.missing_logs >> /var/log/labpm_cron.log 2>&1

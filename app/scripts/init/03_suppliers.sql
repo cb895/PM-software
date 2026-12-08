@@ -1,5 +1,5 @@
 -- =============================================================
--- SUPPLIER SEED DATA — MetabolicTrack Lab PM System
+-- SUPPLIER SEED DATA — PILOT
 -- Generated from Supplier_Details upload
 -- All credentials blanked — update via UI after new logins set up
 -- =============================================================
@@ -72,72 +72,72 @@ INSERT INTO suppliers (name, code, website, supplier_type, notes, onboarding_sta
     ('Origene', 'ORI', NULL, 'Manufacturer', NULL, 'Verified', TRUE);
 
 -- Blank credential placeholders for suppliers that had portal logins
--- Fill these in via the supplier management UI once new MT logins are created
+-- Fill these in via the supplier management UI once new supplier logins are created
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.abbexa.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.abbexa.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Abbexa';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.fortislife.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.fortislife.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Arista Biologicals';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Bangs';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'BioSynth';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'BioTechne';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Drummond';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Eli Tech';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.fishersci.com', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.fishersci.com', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Fisher Scientific';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Impak Corporation';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.medixbiochemica.com', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.medixbiochemica.com', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Medix Biochemica';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.rndsystems.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.rndsystems.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Ruishan';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Sartorius';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Scientific Notebook Company';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.sigmaaldrich.com/US/en/login', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.sigmaaldrich.com/US/en/login', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Sigma Aldrich';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://identity.thermofisher.com/account-center/signin.html', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://identity.thermofisher.com/account-center/signin.html', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'ThermoFisher';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.fedex.com/secure-login/en-us/', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.fedex.com/secure-login/en-us/', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'FedEx';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'USA Scientific';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, 'https://www.antibodies-online.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, 'https://www.antibodies-online.com/', NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Antibodies Online';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'LSBio';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Southern Biotech';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Jackson Immunoresearch';
 INSERT INTO supplier_credentials (supplier_id, portal_url, username, encrypted_password, portal_email, account_number, notes)
-SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after MT login setup'
+SELECT id, NULL, NULL, NULL, NULL, NULL, 'Credentials pending — update after supplier login setup'
 FROM suppliers WHERE name = 'Cytivia';
 
 -- Verification

@@ -1,5 +1,5 @@
 """
-MetabolicTrack Lab PM — FastAPI Application
+PILOT — FastAPI Application
 """
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -23,7 +23,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="MetabolicTrack Lab PM API",
+    title="PILOT API",
     version="1.0.0",
     docs_url="/api/docs",
     redoc_url="/api/redoc",
@@ -60,4 +60,4 @@ app.include_router(validation.router,      prefix="/validation",     tags=["Vali
 
 @app.get("/health")
 async def health():
-    return {"status": "ok", "app": "MetabolicTrack Lab PM"}
+    return {"status": "ok", "app": "PILOT"}

@@ -1,5 +1,5 @@
 -- =============================================================
--- KPI Setup — MetabolicTrack Lab PM System
+-- KPI Setup — PILOT
 -- Seeds the four core system KPIs for all lab techs
 -- Runs after schema, users, and tasks are in place
 -- =============================================================

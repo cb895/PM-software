@@ -42,7 +42,7 @@ def send_email(
 
     try:
         msg = MIMEMultipart("mixed")
-        msg["From"]    = f"MetabolicTrack Lab PM <{settings.gmail_sender}>"
+        msg["From"]    = f"PILOT <{settings.gmail_sender}>"
         msg["To"]      = ", ".join(recipients)
         msg["Subject"] = subject
 

@@ -1,9 +1,13 @@
 # CLAUDE.md — Lab PM tracker (Cascadia Biotechnologies)
 
 Project-management app Chris Bagley (ops, Cascadia Biotechnologies) runs
-for the lab. Originally built at Metabolic Track; still carries Metabolic
-Track branding (name, logo, @metabolictrack.com emails) — Chris has not
-asked for a rebrand yet. Cascadia does R&D of rapid lateral flow assays;
+for the lab. Originally built at Metabolic Track. Dec 2026: the visible
+Metabolic Track branding was replaced with the neutral name **PILOT**
+(Projects, Inventory, Logs, Operations & Tracking; "PL" logo badge). Do NOT
+brand it as Cascadia — the company hasn't formally moved over yet. Still
+deliberately unchanged: the @metabolictrack.com login emails (live
+accounts) and internal `labpm_*` container/DB names (renaming would orphan
+the server's data volume). Cascadia does R&D of rapid lateral flow assays;
 next launch is a bovine TB test for dairy cows (UK market). The company
 moves Cleveland → Portland in spring 2027 (lab space via Hemex).
 
@@ -42,6 +46,5 @@ Kaytlyn = qm_director (Quality Manager), Andrew = lab_tech.
 ## Open items
 - Branch not yet merged into the default branch
   (`claude/project-mgmt-deployment-review-cq7700`).
-- Possible rebrand to Cascadia.
 - The repo is public and PERMISSIONS.md lists staff names/emails.
 - A sister copy for Split Y Ranch lives in cb895/SplitYRanch-PM.

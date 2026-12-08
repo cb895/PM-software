@@ -74,8 +74,8 @@ export default function AppLayout() {
       <aside className="sidebar">
         <div className="sidebar-header">
           <div className="sidebar-logo">
-            <span className="logo-mark">MT</span>
-            {!collapsed && <span className="logo-text">MetabolicTrack</span>}
+            <span className="logo-mark">PL</span>
+            {!collapsed && <span className="logo-text">PILOT</span>}
           </div>
           <button
             className="collapse-btn"

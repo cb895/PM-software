@@ -1,4 +1,4 @@
-# MetabolicTrack Lab PM — Permissions Reference
+# PILOT — Permissions Reference
 
 Last updated: September 3, 2026
 
