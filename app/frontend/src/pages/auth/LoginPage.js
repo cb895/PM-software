@@ -27,11 +27,12 @@ export default function LoginPage() {
     <div className="login-page">
       <div className="login-card">
         <div className="login-logo">
-          <span className="login-logo-mark">MT</span>
-          <span className="login-logo-name">MetabolicTrack</span>
+          <span className="login-logo-mark">PL</span>
+          <span className="login-logo-name">PILOT</span>
         </div>
+        <p className="login-tagline">Projects · Inventory · Logs · Operations · Tracking</p>
         <h1 className="login-title">Sign in</h1>
-        <p className="login-subtitle">Use your @metabolictrack.com email</p>
+        <p className="login-subtitle">Use your work email</p>
 
         <form onSubmit={handleSubmit} className="login-form" noValidate>
           <Input
@@ -39,7 +40,7 @@ export default function LoginPage() {
             type="email"
             value={email}
             onChange={e => setEmail(e.target.value)}
-            placeholder="cb@metabolictrack.com"
+            placeholder="you@company.com"
             autoComplete="email"
             autoFocus
           />

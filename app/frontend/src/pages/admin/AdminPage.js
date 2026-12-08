@@ -331,7 +331,7 @@ function CreateAccountModal({ open, onClose, onSuccess }) {
           type="email"
           value={form.email}
           onChange={e => set('email', e.target.value)}
-          placeholder="jane@metabolictrack.com"
+          placeholder="jane@company.com"
         />
         <div className="field">
           <label className="field-label">Role *</label>

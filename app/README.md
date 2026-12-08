@@ -1,4 +1,4 @@
-# MetabolicTrack Lab PM — Deployment Guide
+# PILOT — Deployment Guide
 ## Intel N100 Mini PC · Ubuntu Server 24.04 LTS
 
 ---

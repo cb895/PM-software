@@ -1,5 +1,5 @@
 -- =============================================================
--- Budget Setup — MetabolicTrack Lab PM System
+-- Budget Setup — PILOT
 -- Run after schema.sql and cortisol_p1_tasks_seed.sql
 -- =============================================================
 

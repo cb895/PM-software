@@ -16,6 +16,7 @@ const NAV_ITEMS = [
   { to: '/consumables',     label: 'Consumables',      icon: '◎', roles: NON_INTERN_ROLES },
   { to: '/daily-logs',      label: 'Daily logs',       icon: '◱', roles: NON_INTERN_ROLES },
   { to: '/tasks',           label: 'Tasks & Gantt',    icon: '◫', roles: NON_INTERN_ROLES },
+  { to: '/validation',      label: 'Validation',       icon: '✓', roles: NON_INTERN_ROLES },
   { to: '/budget',          label: 'Budget',           icon: '◈', roles: ['ops_manager','ceo'] },
   { to: '/kpi',             label: 'KPI tracking',     icon: '◉', roles: ['ops_manager','ceo'] },
   { to: '/reports',         label: 'Weekly reports',   icon: '◧', roles: NON_INTERN_ROLES },
@@ -73,8 +74,8 @@ export default function AppLayout() {
       <aside className="sidebar">
         <div className="sidebar-header">
           <div className="sidebar-logo">
-            <span className="logo-mark">MT</span>
-            {!collapsed && <span className="logo-text">MetabolicTrack</span>}
+            <span className="logo-mark">PL</span>
+            {!collapsed && <span className="logo-text">PILOT</span>}
           </div>
           <button
             className="collapse-btn"

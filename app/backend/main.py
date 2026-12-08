@@ -1,5 +1,5 @@
 """
-MetabolicTrack Lab PM — FastAPI Application
+PILOT — FastAPI Application
 """
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -9,7 +9,7 @@ from core.config   import settings
 from core.database import engine, Base
 from routers import auth, dashboard, purchase_orders, suppliers, consumables
 from routers import daily_logs, tasks, budget, kpi, reports, notifications, hr, projects
-from routers import intern_logs
+from routers import intern_logs, validation
 
 
 @asynccontextmanager
@@ -23,7 +23,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="MetabolicTrack Lab PM API",
+    title="PILOT API",
     version="1.0.0",
     docs_url="/api/docs",
     redoc_url="/api/redoc",
@@ -55,8 +55,9 @@ app.include_router(notifications.router,   prefix="/notifications",  tags=["Noti
 app.include_router(hr.router,              prefix="/hr",             tags=["HR"])
 app.include_router(projects.router,        prefix="/projects",       tags=["Projects"])
 app.include_router(intern_logs.router,     prefix="/intern-logs",    tags=["Intern Logs"])
+app.include_router(validation.router,      prefix="/validation",     tags=["Validation"])
 
 
 @app.get("/health")
 async def health():
-    return {"status": "ok", "app": "MetabolicTrack Lab PM"}
+    return {"status": "ok", "app": "PILOT"}

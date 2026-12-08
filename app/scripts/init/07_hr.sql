@@ -1,5 +1,5 @@
 -- =============================================================
--- HR Portal Schema — MetabolicTrack Lab PM
+-- HR Portal Schema — PILOT
 -- Time off requests, calendar, in/out status, leave balances
 -- =============================================================
 
