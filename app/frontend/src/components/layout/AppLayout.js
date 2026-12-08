@@ -16,6 +16,7 @@ const NAV_ITEMS = [
   { to: '/consumables',     label: 'Consumables',      icon: '◎', roles: NON_INTERN_ROLES },
   { to: '/daily-logs',      label: 'Daily logs',       icon: '◱', roles: NON_INTERN_ROLES },
   { to: '/tasks',           label: 'Tasks & Gantt',    icon: '◫', roles: NON_INTERN_ROLES },
+  { to: '/validation',      label: 'Validation',       icon: '✓', roles: NON_INTERN_ROLES },
   { to: '/budget',          label: 'Budget',           icon: '◈', roles: ['ops_manager','ceo'] },
   { to: '/kpi',             label: 'KPI tracking',     icon: '◉', roles: ['ops_manager','ceo'] },
   { to: '/reports',         label: 'Weekly reports',   icon: '◧', roles: NON_INTERN_ROLES },

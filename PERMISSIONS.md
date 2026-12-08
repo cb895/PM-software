@@ -39,6 +39,24 @@ detail (names, via `GET /daily-logs/missing`) is ops_manager-only; see
 Daily Logs below. These are two different endpoints backing two
 different pieces of UI, not conflicting rules for the same feature.
 
+### Validation & release
+| Action | lab_tech | qm_director | ceo | ops_manager |
+|---|---|---|---|---|
+| View studies, lots, submissions | ✅ | ✅ | ✅ | ✅ |
+| Create / edit studies, lots, submissions | — | ✅ | ✅ | ✅ |
+| Approve a study (sets outcome, locks record) | — | ✅ | — | — |
+| Release / reject a lot | — | ✅ | — | — |
+| Delete (unapproved study, unreleased lot, submission) | — | — | — | ✅ |
+
+QM sign-off is deliberately limited to `qm_director` so quality decisions
+stay independent of the people running the work. A study can only be
+approved from **Data review** with a result summary recorded; a lot can
+only be released from **QC testing** / **On hold** with QC results
+recorded, and a rejection needs a reason. Approved studies and
+released/rejected lots are locked (notes only). Moving a study to Data
+review or a lot to QC testing notifies the QM; QM decisions notify the
+ops manager.
+
 ### Purchase Orders
 | Action | lab_tech | qm_director | ceo | ops_manager |
 |---|---|---|---|---|

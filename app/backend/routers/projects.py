@@ -391,6 +391,11 @@ async def delete_project(
     await db.execute(text(
         "DELETE FROM consumables WHERE project_id = :id"
     ), {"id": project_id})
+    # Validation records (studies, lots, regulatory submissions)
+    for tbl in ("validation_studies", "lot_releases", "regulatory_submissions"):
+        await db.execute(text(
+            f"DELETE FROM {tbl} WHERE project_id = :id"
+        ), {"id": project_id})
     # Project phases
     await db.execute(text(
         "DELETE FROM project_phases WHERE project_id = :id"

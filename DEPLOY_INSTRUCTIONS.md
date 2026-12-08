@@ -86,6 +86,8 @@ docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/12_intern_logs.sql labpm_db
 docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/13_daily_log_revisions.sql labpm_db:/13.sql
 docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/14_po_line_item_budget_treatment.sql labpm_db:/14.sql
 docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/15_remove_pw_schedule.sql labpm_db:/15.sql
+docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/16_validation_tracking.sql labpm_db:/16.sql
+docker cp ~/MetabolicTrack_LabPM_v1.9.10/sql_patches/17_launch_template_and_portland_move.sql labpm_db:/17.sql
 
 # Run them in order
 docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /01.sql
@@ -103,7 +105,15 @@ docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user l
 docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /13.sql
 docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /14.sql
 docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /15.sql
+docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /16.sql
+docker compose -f ~/labpm-docker/docker-compose.yml exec db psql -U labpm_user labpm -f /17.sql
 ```
+
+> Patch 16 adds the Validation page tables (validation studies, lot
+> release, regulatory submissions). Patch 17 adds two project templates
+> ("Diagnostic test launch — lateral flow" and "Lab relocation") and
+> creates the PDX-MOVE project (Cleveland → Portland, spring 2027) from
+> the relocation template. Both are safe to re-run.
 
 > Patch 07 re-derives every employee's `pto_used`/`pto_pending` directly
 > from their `leave_requests` history, correcting any balance inflated by

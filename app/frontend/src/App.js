@@ -17,6 +17,7 @@ import HRPage       from './pages/hr/HRPage';
 import ProjectsPage from './pages/projects/ProjectsPage';
 import ProfilePage  from './pages/admin/ProfilePage';
 import InternHoursPage from './pages/intern-hours/InternHoursPage';
+import ValidationPage from './pages/validation/ValidationPage';
 
 const NON_INTERN_ROLES = ['lab_tech', 'ops_manager', 'qm_director', 'ceo'];
 
@@ -72,6 +73,9 @@ function AppRoutes() {
           <RequireAuth roles={['ops_manager','ceo']}>
             <KpiPage />
           </RequireAuth>
+        } />
+        <Route path="validation/*"      element={
+          <RequireAuth roles={NON_INTERN_ROLES}><ValidationPage /></RequireAuth>
         } />
         <Route path="reports/*"         element={
           <RequireAuth roles={NON_INTERN_ROLES}><ReportsPage /></RequireAuth>
